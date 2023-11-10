@@ -50,9 +50,9 @@ for y in range(16):
     for x in range(16):
         color = matrix[y][x]
         if color == 1:
-            unicorn.set_pixel(x, y, 0, 0, 0)
-        elif color == 2:
             unicorn.set_pixel(x, y, 255, 255, 255)
+        elif color == 2:
+            unicorn.set_pixel(x, y, 0, 0, 0)
         elif color == 3:
             unicorn.set_pixel(x, y, 0, 255, 0)
         elif color == 0:
